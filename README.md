@@ -1,7 +1,9 @@
 <div align="center">
 
+# Hi, I'm Emmanuel Oti 👋
+
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=32&pause=1000&color=F75C7E&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Emmanuel+Oti+%F0%9F%91%8B;Climate+Scientist;Full-Stack+Developer;I+build+things+that+ship." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=F75C7E&center=true&vCenter=true&width=600&lines=Climate+Scientist;Full-Stack+Developer;I+build+things+that+ship." alt="Typing SVG" />
 </a>
 
 <p>
@@ -99,5 +101,5 @@ Real products I've architected and built end-to-end — private repos, but here'
 <div align="center">
   <sub>Thanks for stopping by ⭐</sub>
   <br><br>
-  <img src="https://profile-counter.glitch.me/BIG-EEEE/count.svg" alt="Visitor count" />
+  <img src="https://komarev.com/ghpvc/?username=BIG-EEEE&label=Profile+Views&color=61dafb&style=flat" alt="Visitor count" />
 </div>
