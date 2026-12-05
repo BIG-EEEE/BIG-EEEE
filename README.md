@@ -2,8 +2,8 @@
 
 # Hi, I'm Emmanuel Oti 👋
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=F75C7E&center=true&vCenter=true&width=600&lines=Climate+Scientist;Full-Stack+Developer;I+build+things+that+ship." alt="Typing SVG" />
+<a href="https://nexxbuild.org">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=D8F26A&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Climate+Scientist;I+build+things+that+ship." alt="Full-Stack Developer, Climate Scientist, I build things that ship." />
 </a>
 
 <p>
@@ -26,15 +26,37 @@
 
 I graduated from Kwame Nkrumah University of Science and Technology (KNUST), Kumasi, Ghana, with a background in Meteorology and Climate Science. My research examined the drivers of rainfall variability in Northern Ghana — analyzing ENSO, Land Use and Land Cover Change (LULCC), and the Inter-Tropical Convergence Zone (ITCZ) using statistical methods including the Pearson Correlation Method. The findings identified LULCC and ITCZ as the dominant drivers of rainfall variability in the region.
 
-Alongside that research, I design and build production software — commercial platforms, business systems, and WordPress products — combining data analysis, automation, and modern web engineering to ship things people actually use.
+Alongside that research, I design and build production software — commercial platforms, business systems, marketplaces and WordPress products — combining data analysis, automation, and modern web engineering to ship things people actually use.
+
+<br>
+
+<div align="center">
+
+<img src="assets/stats.svg" width="880" alt="993 contributions in the last 12 months, 40 repositories, 7 live projects, 114 UI components shipped" />
+
+</div>
 
 <br>
 
 ## 🚀 Featured Work
 
-Real products I've architected and built end-to-end — private repos, but here's what's inside:
+Live projects, shown as they look on a phone. Click a card to open the site.
 
-- **KMD Agency** — a full commercial agency-management platform: client portal, project workflow, commerce/checkout, CRM, blog & block editor, a guided self-service installer, and PWA support. Built with Laravel, Inertia.js, React, TypeScript, and Tailwind CSS.
+<div align="center">
+
+<a href="https://nexxbuild.org"><img src="assets/card-nexxbuild.svg" width="440" alt="NexxBuild: component library with an MCP server for coding agents" /></a>
+<a href="https://qavero.destinyfamily.org"><img src="assets/card-qavero.svg" width="440" alt="Qavero: workflow automation SaaS" /></a>
+<a href="https://vendora-two-livid.vercel.app"><img src="assets/card-kejetia-market.svg" width="440" alt="Kejetia Market: a 3D multi-vendor marketplace" /></a>
+<a href="https://afrimall.herwoldcollections.com"><img src="assets/card-afrimall.svg" width="440" alt="Afrimall: quote and supplier marketplace" /></a>
+<a href="https://adomimportgh.com"><img src="assets/card-adom-import-gh.svg" width="440" alt="Adom Import GH: import e-commerce store" /></a>
+<img src="assets/card-cadence.svg" width="440" alt="Cadence: Laravel CMS and commerce (private)" />
+<a href="https://laquila-meteo.vercel.app"><img src="assets/card-laquila-meteo.svg" width="440" alt="L'Aquila Meteo: weather dashboard" /></a>
+
+</div>
+
+**Also built (private repos):**
+
+- **KMD Agency** — a full commercial agency-management platform: client portal, project workflow, commerce/checkout, CRM, blog & block editor, a guided self-service installer, and PWA support. Laravel, Inertia.js, React, TypeScript, Tailwind CSS.
 - **KMD Platform** — a licensing and activation system for distributing and protecting software products, with usage validation and API-driven license management.
 - **SocietyPro** — a modern organization-management environment for membership, operations, and internal workflows.
 - **KMD Docs Pro** — a WordPress documentation plugin for structured, searchable product docs.
@@ -76,30 +98,22 @@ Real products I've architected and built end-to-end — private repos, but here'
 
 ## 🌱 Currently
 
-- 🔭 Building real, shipped products — commerce platforms, client portals, licensing systems — not just tutorials.
-- 📊 Keeping a consistent GitHub streak across climate data analysis, machine learning experiments, and web development.
-- 🤝 Open to collaborations in climate science & environmental research, AI/data analytics, and research-driven or commercial software.
-- ⚡ Fun fact: I rarely rest until a project is fully shipped.
-
-<br>
-
-## ⚡ GitHub Stats
-
-<div align="center">
-
-<img height=165 src="https://github-readme-stats.vercel.app/api?username=BIG-EEEE&show_icons=true&theme=react&border_color=61dafb&hide_border=true&count_private=true&include_all_commits=true" alt="BIG-EEEE's GitHub stats" />
-<img height=165 src="https://streak-stats.demolab.com/?user=BIG-EEEE&theme=react&border=61dafb&hide_border=true" alt="BIG-EEEE's GitHub streak" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BIG-EEEE&hide=c%23,powershell,Mathematica,Ruby,Objective-C,Objective-C%2b%2b,Cuda&title_color=61dafb&text_color=ffffff&icon_color=61dafb&bg_color=20232a&langs_count=8&layout=compact&border_color=61dafb&hide_border=true&size_weight=0.5&count_weight=0.5" alt="Top languages" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=BIG-EEEE&custom_title=Emmanuel%20Oti's%20Contribution%20Graph&bg_color=0d1117&color=5bcdec&line=5bcdec&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution graph" />
-
-</div>
+- 🔭 Building and shipping real products: marketplaces, automation SaaS, commerce platforms and client portals.
+- 🧩 Maintaining [NexxBuild](https://nexxbuild.org), a library of UI components with an MCP server so coding agents can install them.
+- 🤝 Open to remote work and collaborations in full-stack development, climate science, and AI/data analytics.
 
 <br>
 
 <div align="center">
-  <sub>Thanks for stopping by ⭐</sub>
-  <br><br>
-  <img src="https://komarev.com/ghpvc/?username=BIG-EEEE&label=Profile+Views&color=61dafb&style=flat" alt="Visitor count" />
+
+<img height="165" src="https://streak-stats.demolab.com/?user=BIG-EEEE&background=151518&border=2A2A30&stroke=2A2A30&ring=D8F26A&fire=D8F26A&currStreakNum=F4F4F5&sideNums=F4F4F5&currStreakLabel=D8F26A&sideLabels=9A9AA3&dates=9A9AA3&hide_border=false" alt="BIG-EEEE's GitHub streak" />
+
+<br><br>
+
+<img src="https://komarev.com/ghpvc/?username=BIG-EEEE&label=Profile+Views&color=D8F26A&style=flat" alt="Visitor count" />
+
+<br>
+
+<sub>Thanks for stopping by ⭐</sub>
+
 </div>
