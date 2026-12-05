@@ -3,7 +3,7 @@
 # Hi, I'm Emmanuel Oti 👋
 
 <a href="https://nexxbuild.org">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=16A34A&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Climate+Scientist;I+build+things+that+ship." alt="Full-Stack Developer, Climate Scientist, I build things that ship." />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=16A34A&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;WordPress+Developer;I+build+things+that+ship." alt="Full-Stack Developer, WordPress Developer, I build things that ship." />
 </a>
 
 <p>
@@ -18,15 +18,13 @@
   </a>
 </p>
 
-### Bridging Climate Science, Data Analytics & Full-Stack Development
+### Full-Stack Development, Automation & Data
 
 </div>
 
 <br>
 
-I graduated from Kwame Nkrumah University of Science and Technology (KNUST), Kumasi, Ghana, with a background in Meteorology and Climate Science. My research examined the drivers of rainfall variability in Northern Ghana — analyzing ENSO, Land Use and Land Cover Change (LULCC), and the Inter-Tropical Convergence Zone (ITCZ) using statistical methods including the Pearson Correlation Method. The findings identified LULCC and ITCZ as the dominant drivers of rainfall variability in the region.
-
-Alongside that research, I design and build production software — commercial platforms, business systems, marketplaces and WordPress products — combining data analysis, automation, and modern web engineering to ship things people actually use.
+I design and build production software — commercial platforms, business systems, marketplaces and WordPress products — combining automation, data analysis, and modern web engineering to ship things people actually use.
 
 <br>
 
@@ -88,7 +86,7 @@ More live work: [Adom Import GH](https://adomimportgh.com) (import e-commerce), 
 
 - 🔭 Building and shipping real products: marketplaces, automation SaaS, commerce platforms and client portals.
 - 🧩 Maintaining [NexxBuild](https://nexxbuild.org), a library of UI components with an MCP server so coding agents can install them.
-- 🤝 Open to remote work and collaborations in full-stack development, climate science, and AI/data analytics.
+- 🤝 Open to remote work and collaborations in full-stack development and AI/data analytics.
 
 <br>
 
