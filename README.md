@@ -3,7 +3,7 @@
 # Hi, I'm Emmanuel Oti 👋
 
 <a href="https://nexxbuild.org">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=D8F26A&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Climate+Scientist;I+build+things+that+ship." alt="Full-Stack Developer, Climate Scientist, I build things that ship." />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=16A34A&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Climate+Scientist;I+build+things+that+ship." alt="Full-Stack Developer, Climate Scientist, I build things that ship." />
 </a>
 
 <p>
@@ -42,17 +42,18 @@ Alongside that research, I design and build production software — commercial p
 
 Live projects, shown as they look on a phone. Click a card to open the site.
 
-<div align="center">
+<table>
+  <tr>
+    <td width="50%"><a href="https://nexxbuild.org"><img src="assets/card-nexxbuild.svg" width="100%" alt="NexxBuild: component library with an MCP server for coding agents" /></a></td>
+    <td width="50%"><a href="https://qavero.destinyfamily.org"><img src="assets/card-qavero.svg" width="100%" alt="Qavero: workflow automation SaaS" /></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://vendora-two-livid.vercel.app"><img src="assets/card-kejetia-market.svg" width="100%" alt="Kejetia Market: a 3D multi-vendor marketplace" /></a></td>
+    <td width="50%"><a href="https://afrimall.herwoldcollections.com"><img src="assets/card-afrimall.svg" width="100%" alt="Afrimall: quote and supplier marketplace" /></a></td>
+  </tr>
+</table>
 
-<a href="https://nexxbuild.org"><img src="assets/card-nexxbuild.svg" width="440" alt="NexxBuild: component library with an MCP server for coding agents" /></a>
-<a href="https://qavero.destinyfamily.org"><img src="assets/card-qavero.svg" width="440" alt="Qavero: workflow automation SaaS" /></a>
-<a href="https://vendora-two-livid.vercel.app"><img src="assets/card-kejetia-market.svg" width="440" alt="Kejetia Market: a 3D multi-vendor marketplace" /></a>
-<a href="https://afrimall.herwoldcollections.com"><img src="assets/card-afrimall.svg" width="440" alt="Afrimall: quote and supplier marketplace" /></a>
-<a href="https://adomimportgh.com"><img src="assets/card-adom-import-gh.svg" width="440" alt="Adom Import GH: import e-commerce store" /></a>
-<img src="assets/card-cadence.svg" width="440" alt="Cadence: Laravel CMS and commerce (private)" />
-<a href="https://laquila-meteo.vercel.app"><img src="assets/card-laquila-meteo.svg" width="440" alt="L'Aquila Meteo: weather dashboard" /></a>
-
-</div>
+More live work: [Adom Import GH](https://adomimportgh.com) (import e-commerce), [L'Aquila Meteo](https://laquila-meteo.vercel.app) (weather dashboard) and Cadence (Laravel CMS and commerce, private).
 
 **Also built (private repos):**
 
