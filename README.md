@@ -18,7 +18,7 @@
   </a>
 </p>
 
-### Full-Stack Development, Automation & Data
+### Full-Stack Development, Wordpress Developer, Automation & Data
 
 </div>
 
